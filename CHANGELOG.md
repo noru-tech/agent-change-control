@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format is based on
 
 ## [Unreleased]
 
+## [0.8.1] - 2026-12-11
+
 ### Changed
 - TLS for the GitHub and GitLab collectors now uses the `aws-lc-rs` crypto provider instead of
   `ring`, following the `ureq` 3.6 default for its `rustls` feature.
@@ -447,7 +449,8 @@ unchanged; digests and finding identifiers are not.
 - Completeness and unknown assessments, integrity validation and dated dispositions.
 - Fixture goldens, CLI tests, loopback GitHub tests, snapshot tests and CI.
 
-[Unreleased]: https://github.com/noru-tech/agent-change-control/compare/v0.8.0...HEAD
+[Unreleased]: https://github.com/noru-tech/agent-change-control/compare/v0.8.1...HEAD
+[0.8.1]: https://github.com/noru-tech/agent-change-control/compare/v0.8.0...v0.8.1
 [0.8.0]: https://github.com/noru-tech/agent-change-control/compare/v0.7.0...v0.8.0
 [0.7.0]: https://github.com/noru-tech/agent-change-control/compare/v0.6.0...v0.7.0
 [0.6.0]: https://github.com/noru-tech/agent-change-control/compare/v0.5.4...v0.6.0
