@@ -26,7 +26,7 @@ variables:
   ACC_VERSION: "0.8.1"
   # The digest of agent-change-control-x86_64-unknown-linux-musl.tar.xz in that release. Written
   # here rather than read from the file published beside it.
-  ACC_SHA256: a6637de897235bec9419e7676b6454d03d1703e14f0c3625657a5632009a2ee6
+  ACC_SHA256: 888786d124d954344ff6b4de5eec4586e7fc4e835c201813d92a243ef49f0eb3
   # cosign 3 writes the Sigstore bundle format (a dsseEnvelope) that acc verify reads; older cosign
   # writes a format it does not. The digest is of cosign-linux-amd64 in that release.
   COSIGN_VERSION: "3.1.3"
